@@ -8,3 +8,7 @@ Controls: arrows or A/D to steer, S to brake, Space for nitro.
 
 - `public/index.html`: the web game
 - `original/3dcarracing.cpp`: the original college version
+
+## Play online
+
+[Play Turbo Racing 3D](https://turbo-racing-3d.roianil0007.workers.dev)
